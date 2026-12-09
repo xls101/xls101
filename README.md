@@ -26,7 +26,8 @@
       <h3>🧩 <a href="https://github.com/xls101/innerself-daily-3d-mind-maze">Inner Self · Daily 3D Mind Maze</a></h3>
       <p><b>One move, two minds.</b> A Reddit-native daily 3D spatial puzzle built with Godot 4.7.2 & Devvit Web — featuring Wall-Rub Phase Shift mechanics across 365 daily cubes.</p>
       <p>
-        <a href="https://youtu.be/mtLloEvrQAE"><b>▶ 58s 1080p Demo</b></a> ·
+        <a href="https://xls101.github.io/innerself-daily-3d-mind-maze/"><b>▶ Play Live in Browser</b></a> ·
+        <a href="https://youtu.be/mtLloEvrQAE">58s Video</a> ·
         <a href="https://github.com/xls101/innerself-daily-3d-mind-maze">Source</a>
       </p>
       <sub><code>Godot 4.7.2</code> · <code>GDScript</code> · <code>Devvit Web</code> · <code>WebAssembly</code> · <code>WebGL2</code></sub>
